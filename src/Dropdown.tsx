@@ -124,6 +124,8 @@ export function Dropdown<T = string>({ selections, value, onChange, maxMenuHeigh
                     control: (provided: CSSObject) => ({
                         ...provided,
                         display: 'flex',
+                        backgroundColor: isDarkMode? (cardColorVariant ? 'var(--FastSchwarz, black)' : 'black') : cardColorVariant ? 'var(--FastWeiß, white)' : 'white',
+                        color: isDarkMode? 'white' : 'black',
                         ...(width ? { width } : {})
                     }),
                     menu: (provided: CSSObject) => ({
