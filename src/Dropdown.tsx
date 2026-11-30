@@ -121,8 +121,8 @@ export function Dropdown<T = string>({ selections, value, onChange, maxMenuHeigh
                         color: isDarkMode? 'white' : 'black',
                         ...(width ? { width } : {})
                     }),
-                    control: (provided: CSSObject) => ({
-                        ...provided,
+                    control: () => ({
+                        // ...provided overrides the DarkMode support
                         display: 'flex',
                         backgroundColor: isDarkMode? (cardColorVariant ? 'var(--FastSchwarz, black)' : 'black') : cardColorVariant ? 'var(--FastWeiß, white)' : 'white',
                         color: isDarkMode? 'white' : 'black',
