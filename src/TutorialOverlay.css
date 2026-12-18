@@ -55,7 +55,7 @@
     border-radius: 12px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
     max-width: 500px;
-    width: 90%;
+    width: 32rem;
     animation: fadeIn 0.3s ease-in-out;
     z-index: 10001;
     position: fixed;
