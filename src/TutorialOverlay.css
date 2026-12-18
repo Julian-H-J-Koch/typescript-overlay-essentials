@@ -58,6 +58,15 @@
     width: 90%;
     animation: fadeIn 0.3s ease-in-out;
     z-index: 10001;
+    position: fixed;
+    right: auto;
+    bottom: auto;
+    margin: 0;
+    transform: none;
+    box-sizing: border-box;
+    max-width: calc(100vw - 2rem);
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
 }
 
 @keyframes fadeIn {
